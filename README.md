@@ -1,4 +1,4 @@
-# 5-Sensor PID Line Follower Robot using MSP430
+# PID Line Follower Robot using MSP430
 
 An autonomous two-wheeled robot that follows a black line on a white surface using a 5-channel analog IR sensor array, a **PID controller** running on a TI **MSP430F5529**, and an **L298N** motor driver. It calibrates its own sensors, follows curves smoothly, recovers when it loses the line, and stops at a finish marker.
 
